@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("dotnet.api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+547ceabc59256999f38898022ea3d121d2fb0d72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d197699ca97fdd67e1582fec8caf321627d2de8")]
 [assembly: System.Reflection.AssemblyProductAttribute("dotnet.api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("dotnet.api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
